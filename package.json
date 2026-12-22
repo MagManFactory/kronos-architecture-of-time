@@ -1,0 +1,30 @@
+{
+  "name": "kronos-architecture-of-time",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "KRONOS — The Architecture of Time: A photorealistic, mechanically functional 3D astronomical clock and planetary orrery by Core Loop Studio.",
+  "scripts": {
+    "dev": "vite --port 5173",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --port 8080",
+    "start": "node server.js",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "@fontsource/ibm-plex-mono": "^5.1.1",
+    "@fontsource/ibm-plex-sans": "^5.1.1",
+    "@fontsource/inter": "^5.1.1",
+    "astronomy-engine": "^2.1.19",
+    "gsap": "^3.12.7",
+    "three": "^0.172.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "@types/three": "^0.172.0",
+    "typescript": "^5.7.3",
+    "vite": "^6.1.0",
+    "vitest": "^3.0.5"
+  }
+}
